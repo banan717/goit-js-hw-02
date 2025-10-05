@@ -3,7 +3,7 @@ function  formatMessage(message, maxLength){
     if(len <= maxLength){
         return message;
     }else{
-        return `${message.slice(message, maxLength)}...`;
+        return `${message.slice(0, maxLength)}...`;
     }
 }
 
